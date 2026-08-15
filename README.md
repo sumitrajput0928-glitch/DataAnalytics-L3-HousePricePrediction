@@ -1,6 +1,6 @@
 # House Price Prediction with Linear Regression
 
-## Project Overview
+## Oasis Infobyte Data Analytics Internship - Level 3 Project
 
 This project develops an end-to-end machine learning solution to predict house prices using Linear Regression and regularized regression models.
 
